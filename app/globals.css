@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply font-merriweather text-gray-800;
+}
+
+h1, h2, h3, h4, nav, .menu-link {
+  @apply font-itim;
+}
